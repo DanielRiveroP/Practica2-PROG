@@ -13,14 +13,29 @@ public class Participante {
         this.categoria = categoria;
     }
 
-    public String getIdJugador() { return idJugador; }
-    public void setIdJugador(String idJugador) { this.idJugador = idJugador; }
+    public String getIdJugador() { 
+        return idJugador; 
+    }
 
-    public String getNombre() { return nombre; }
-    public void setNombre(String nombre) { this.nombre = nombre; }
+    public void setIdJugador(String idJugador) { 
+        this.idJugador = idJugador; 
+    }
 
-    public String getCategoria() { return categoria; }
-    public void setCategoria(String categoria) { this.categoria = categoria; }
+    public String getNombre() { 
+        return nombre; 
+    }
+
+    public void setNombre(String nombre) { 
+        this.nombre = nombre; 
+    }
+
+    public String getCategoria() { 
+        return categoria; 
+    }
+
+    public void setCategoria(String categoria) { 
+        this.categoria = categoria; 
+    }
 
     @Override
     public String toString() {
